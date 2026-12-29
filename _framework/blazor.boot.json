@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "BlazorApp",
   "resources": {
-    "hash": "sha256-s/VqhOydeFZGZej53WT3fzDh7ujH/K5Wuj9UGnwBGxw=",
+    "hash": "sha256-EuR7Y3cc9tJt9Z5PpEZD7/OQYOOi9u7sTXX7KRq0V5Y=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-sn/g61GjVPhViOYQDkq1OMlk0eyS9r2Hi0qgU2o0HIU="
     },
@@ -47,7 +47,7 @@
       "System.Text.Json.wasm": "sha256-2uX7GxTvQ2oMynwAqZJOjTeb1uKdNYBmq3GqVrd3XzY=",
       "System.Text.RegularExpressions.wasm": "sha256-6lTM5rK99dTveKD7N9enrJEr67CxhLZgBg3Jkk0mIgo=",
       "System.Private.CoreLib.wasm": "sha256-h9G0yOfUuXL+vK27B1AxSVmGegMC1RjwD0QANTw4jgw=",
-      "BlazorApp.wasm": "sha256-HhCAiyBqWr/nLiJZqofnRNXSbzuaOHl/jhyH4oovS5A="
+      "BlazorApp.wasm": "sha256-L/knR0YGw9UgZFap9DU5L+imMTVhhNtCCA7beNFV9eo="
     }
   },
   "cacheBootResources": true,
